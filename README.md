@@ -1,3 +1,11 @@
+# How to convert Javascript app to desktop app
+
+https://www.electronforge.io/
+
+`sudo npm install electron`
+
+TODO: -create: .PEM
+
 # GitHub x ITCH.IO 
 
 This is the GitHub repository of our entry for Game Off 2026 with the theme SHIFT.
