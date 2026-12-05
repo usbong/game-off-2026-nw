@@ -11,7 +11,7 @@
 ' @company: USBONG
 ' @author: SYSON, MICHAEL B.
 ' @date created: 20221214
-' @date updated: 20261203; from 20261129
+' @date updated: 20261205; from 20261203
 ' @website: www.usbong.ph
 '
 ' References: GitHub itch.io Game Off 2021, 2022, 2023, 2024, 2025
@@ -73,7 +73,7 @@
 			/* Disables both vertical and horizontal scrolling; Google AI Overview */
 			overflow: hidden; 
 		}
-
+		
 		canvas.myCanvas {
 			position: absolute;
 			
@@ -3132,7 +3132,6 @@ var bIsHeroFacingUp=true;//false;
 	var iStarCrowdAnimationDelayCount=0;
 	const iStarCrowdAnimationDelayCountMax=20;
 	
-
 	function executeStageTransition(iInputCurrMapLocation) {
 		//added by Mike, 20261124
 		iCurrOpponentCoinCount=0;
@@ -6154,7 +6153,8 @@ alert((iHeroLifeBarWidth*iLifeBarWidthTotalPoints)-((iCurrHeroLife/iCurrHeroLife
 			// Prevents the event from bubbling up to parent containers
 			event.stopPropagation(); 
 		});
-	
+		
+		
 		bIsGameOver=false;		
 		dElapsedTimeInSeconds=0;
 
@@ -7094,7 +7094,6 @@ alert((iHeroLifeBarWidth*iLifeBarWidthTotalPoints)-((iCurrHeroLife/iCurrHeroLife
 
 		//resetProjectile()				
 		
-		
 		//added by Mike, 20261103
 		//-----------------------------------
 		//reference: https://developer.chrome.com/blog/better-full-screen-mode;
@@ -7106,6 +7105,7 @@ alert((iHeroLifeBarWidth*iLifeBarWidthTotalPoints)-((iCurrHeroLife/iCurrHeroLife
 		if (supportsKeyboardLock) {
 		  document.addEventListener('fullscreenchange', async () => {
 			if (document.fullscreenElement) {
+			  //edited by Mike, 20261205
 			  //lock 
 			  await navigator.keyboard.lock(['Escape']);
 			  
@@ -7135,6 +7135,10 @@ alert((iHeroLifeBarWidth*iLifeBarWidthTotalPoints)-((iCurrHeroLife/iCurrHeroLife
 		iInputDelayAtStageTransitionCount=iInputDelayAtStageTransitionCountMax;
 		executeStageTransition(53);
 */		
+
+		//added by Mike, 20261205
+		//automatically set to full screen upon startup
+		onFullscreenToggle();
 	}
 
   function setExplosionEffectPosition(iInputX, iInputY) {
@@ -24366,6 +24370,22 @@ alert("iColumn: "+iColumn);
 				
 			b1PHasPressedNewGameOrContinueInVersusMode=false; //added by Mike, 20261129
 
+			//edited by Mike, 20261205; from 20261103
+			//called only after having escaped from full screen mode
+			if (e.code==='Escape') { //key escape
+				//alert("DITO!!!");
+				//if has already exited full screen
+				if (!bHasEnteredFulLScreenToggle) {
+					//TODO: -add: a menu asking user if he really wants to exit;
+					process.exit(0);
+				}
+				else {
+					//alert("DITO!!");
+					onFullscreenToggle();
+				}
+				e.stopPropagation(); 
+			}
+
 			
 			//added by Mike, 20261120
 			if ((e.code==='ShiftLeft') || (e.code==='ShiftRight')) {
@@ -24643,15 +24663,6 @@ alert("iColumn: "+iColumn);
 			if (e.keyCode==70) { //key f
 				bIsActionKeyFireballPressed=true;
 			}
-
-/*
-			//added by Mike, 20261103
-			//called only after having escaped from full screen mode
-			if (e.code==='Escape') { //key escape
-				onFullscreenToggle();
-				e.stopPropagation(); 
-			}
-*/
 
 			//note if shift pressed with right-click; menu still appears
 			//noted on Firefox browser, but not on Edge;
@@ -27283,7 +27294,6 @@ function unlockOrientation() {
 	//reference: Google AI Overview; Stack Overflow
 	divIframeWrapper.style.transform = "scale("+fInitialScale+")";
 	divIframeWrapper.style.transformOrigin = "top left";
-	
   }
   
   
