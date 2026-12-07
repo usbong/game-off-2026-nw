@@ -14,6 +14,12 @@
 
 `nwjs-sdk-v0.121.0-linux-x64.tar.gz`
 
+6) Inside the `NW.js SDK`'s `nwjs-sdk-v` folder...
+
+On Windows: run `nw.exe`
+
+On Linux via the Terminal: `./nw`
+
 ## DEV NOTES
 
 ### 1) 20261204-20261205; 
