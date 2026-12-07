@@ -5,9 +5,9 @@
   "window": {
     "title": "Wacky Boxers - Desktop",
     "width": 640,
-    "height": 480,
+    "height": 360,
     "min_width": 640,
-    "min_height": 480,
+    "min_height": 360,
     "position": "center",
     "frame": true,
 	"fullscreen": false
