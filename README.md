@@ -42,11 +42,11 @@ The end result is that I've gotten my JavaScript app running on Windows 11 Pro, 
 
 ### 2) 20261207; 
 
-I've gotten the NW.js to run Wacky Boxers on a LUBUNTU 20.04 Lenovo ideapad 100 laptop, although it threw some error/warnings.
+I've gotten the NW.js to run Wacky Boxers on a LUBUNTU 20.04 Lenovo ideapad 100 laptop, although it threw some errors/warnings.
 
 <img src="https://github.com/usbong/game-off-2026-nw/blob/main/notes/nwWorksWackyBoxersLubuntu20Dot04V20261207.jpg" width="60%" height="60%">
 
-Also, with only 2GB System memory and an Intel(R) Celeron(R)CPU N2940 @1.83GHz, it moved noticeably slowly.
+Also, with only 2GB System Memory and an Intel(R) Celeron(R)CPU N2940 @1.83GHz, it moved noticeably slowly.
 
 <img src="https://github.com/usbong/game-off-2026-nw/blob/main/notes/nwWorksWackyBoxersLubuntu20Dot04RunsDespiteTerminalMessagesV20261207.jpg" width="100%" height="100%">
 
