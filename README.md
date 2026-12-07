@@ -1,3 +1,16 @@
+# Note
+
+Which NW.js version could run on macOS earlier than 13.0?
+
+Google AI Overview 
+
+> NW.js v0.113.0 (and earlier) can run on macOS versions prior to 13.0.
+
+https://dl.nwjs.io/v0.113.0/
+
+https://apple.stackexchange.com/questions/202169/how-can-i-open-an-app-from-an-unidentified-developer-without-using-the-gui
+
+
 # How to convert JavaScript apps to desktop apps?
 
 1) Download the `NW.js SDK` for your OS and machine architecture. https://nwjs.io/downloads/
