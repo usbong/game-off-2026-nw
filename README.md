@@ -1,5 +1,19 @@
 # How to convert JavaScript apps to desktop apps?
 
+1) Download the SDK for your OS and machine architecture. https://nwjs.io/downloads/
+
+2) Extract the NW.js SDK file.
+
+3) Download game-off-2026-nw via Code -> Download ZIP.
+
+4) Extract the game-off-2026-nw zip file. 
+
+5) Transfer the contents of the "nwjs-sdk-v" folder to its NW.js SDK equivalent whose "v" in "nwjs-sdk-v" would indicate its version. As of this writing, we've tested the following to work successfully:
+
+`nwjs-sdk-v0.121.0-win-x64.zip`
+
+`nwjs-sdk-v0.121.0-linux-x64.tar.gz`
+
 ## DEV NOTES
 
 ### 1) 20261204-20261205; 
