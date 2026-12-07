@@ -1,14 +1,14 @@
 # How to convert JavaScript apps to desktop apps?
 
-1) Download the SDK for your OS and machine architecture. https://nwjs.io/downloads/
+1) Download the `NW.js SDK` for your OS and machine architecture. https://nwjs.io/downloads/
 
-2) Extract the NW.js SDK file.
+2) Extract the `NW.js SDK` file.
 
-3) Download game-off-2026-nw via Code -> Download ZIP.
+3) Download `game-off-2026-nw` via `Code -> Download ZIP`.
 
-4) Extract the game-off-2026-nw zip file. 
+4) Extract the `game-off-2026-nw` zip file. 
 
-5) Transfer the contents of the "nwjs-sdk-v" folder to its NW.js SDK equivalent whose "v" in "nwjs-sdk-v" would indicate its version. As of this writing, we've tested the following to work successfully:
+5) Transfer the contents of the `nwjs-sdk-v` folder to its `NW.js SDK` equivalent whose `v` in `nwjs-sdk-v` would indicate its version. As of this writing, we've tested the following to work successfully:
 
 `nwjs-sdk-v0.121.0-win-x64.zip`
 
@@ -39,6 +39,16 @@ I downloaded the [SDK (v0.121.0) for Windows x64](https://nwjs.io/) and created 
 The end result is that I've gotten my JavaScript app running on Windows 11 Pro, but not on a Windows 7 Ultimate machine. 
 
 <img src="https://github.com/usbong/game-off-2026-nw/blob/main/notes/nwWorks20261205T1538.png" width="60%" height="60%">
+
+### 2) 20261207; 
+
+I've gotten the NW.js to run Wacky Boxers on a LUBUNTU 20.04 Lenovo ideapad 100 laptop, although it threw some error/warnings.
+
+<img src="https://github.com/usbong/game-off-2026-nw/blob/main/notes/nwWorksWackyBoxersLubuntu20Dot04V20261207.jpg" width="60%" height="60%">
+
+Also, with only 2GB System memory and an Intel(R) Celeron(R)CPU N2940 @1.83GHz, it moved noticeably slowly.
+
+<img src="https://github.com/usbong/game-off-2026-nw/blob/main/notes/nwWorksWackyBoxersLubuntu20Dot04RunsDespiteTerminalMessagesV20261207.jpg" width="100%" height="100%">
 
 ## Related link
 
