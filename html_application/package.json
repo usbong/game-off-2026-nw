@@ -1,7 +1,7 @@
 {
   "name": "wacky-boxers-desktop-app",
   "version": "1.0.0",
-  "main": "index.html",
+  "main": "html_application/index.html",
   "window": {
     "title": "Wacky Boxers - Desktop",
     "width": 640,
@@ -9,7 +9,7 @@
     "min_width": 640,
     "min_height": 480,
     "position": "center",
-    "frame": false,
+    "frame": true,
 	"fullscreen": false
   }
 }

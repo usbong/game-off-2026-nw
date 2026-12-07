@@ -11,7 +11,7 @@
 ' @company: USBONG
 ' @author: SYSON, MICHAEL B.
 ' @date created: 20221214
-' @date updated: 20261205; from 20261203
+' @date updated: 20261207; from 20261205
 ' @website: www.usbong.ph
 '
 ' References: GitHub itch.io Game Off 2021, 2022, 2023, 2024, 2025
@@ -3132,6 +3132,17 @@ var bIsHeroFacingUp=true;//false;
 	var iStarCrowdAnimationDelayCount=0;
 	const iStarCrowdAnimationDelayCountMax=20;
 	
+	//added by Mike, 20261207
+	//reference: https://stackoverflow.com/questions/23407592/javascript-maximize-unmaximize-window-with-same-button;
+	//last accessed: 20261207
+	//------------------------------
+	const win = nw.Window.get();
+	
+	win.on('maximize', () => {
+		onFullscreenToggle();
+	});
+	//------------------------------
+		
 	function executeStageTransition(iInputCurrMapLocation) {
 		//added by Mike, 20261124
 		iCurrOpponentCoinCount=0;
@@ -24374,15 +24385,21 @@ alert("iColumn: "+iColumn);
 			//called only after having escaped from full screen mode
 			if (e.code==='Escape') { //key escape
 				//alert("DITO!!!");
+/*				//edited by Mike, 20261207	
 				//if has already exited full screen
 				if (!bHasEnteredFulLScreenToggle) {
 					//TODO: -add: a menu asking user if he really wants to exit;
 					process.exit(0);
 				}
 				else {
-					//alert("DITO!!");
+					alert("DITO!!");
 					onFullscreenToggle();
 				}
+*/
+				//removed by Mike, 20261207
+				//win.unmaximize();
+
+				onFullscreenToggle();
 				e.stopPropagation(); 
 			}
 
@@ -27317,6 +27334,9 @@ function unlockOrientation() {
 		document.exitFullscreen()			
 			.then(() => {
 			  //alert("EXITED FULLSCREEN!!");
+
+			  //added by Mike, 20261207
+			  win.unmaximize();
 
 			  bHasEnteredFulLScreenToggle=false;
 			  initStartReset();
