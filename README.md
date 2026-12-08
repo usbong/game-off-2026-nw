@@ -1,20 +1,3 @@
-# Note
-
-Which NW.js version could run on macOS earlier than 13.0?
-
-Google AI Overview 
-
-> NW.js v0.113.0 (and earlier) can run on macOS versions prior to 13.0.
-
-https://dl.nwjs.io/v0.113.0/
-
-https://apple.stackexchange.com/questions/202169/how-can-i-open-an-app-from-an-unidentified-developer-without-using-the-gui
-
-> xattr -dr com.apple.quarantine "nwjs.app"
-
-noted laggy when on full screen, with margin at the bottom;
-
-
 # How to convert JavaScript apps to desktop apps?
 
 1) Download the `NW.js SDK` for your OS and machine architecture. https://nwjs.io/downloads/
@@ -31,11 +14,15 @@ noted laggy when on full screen, with margin at the bottom;
 
 `nwjs-sdk-v0.121.0-linux-x64.tar.gz`
 
+`nwjs-sdk-v0.113.0-osx-x64.zip` (Mac OS Version 12)
+
 6) Inside the `NW.js SDK`'s `nwjs-sdk-v` folder...
 
 On Windows: run `nw.exe`
 
 On Linux via the Terminal: `./nw`
+
+On Mac OS via the Terminal: `./nw`
 
 ## DEV NOTES
 
@@ -69,9 +56,27 @@ I've gotten the NW.js to run Wacky Boxers on a LUBUNTU 20.04 Lenovo ideapad 100 
 
 <img src="https://github.com/usbong/game-off-2026-nw/blob/main/notes/nwWorksWackyBoxersLubuntu20Dot04V20261207.jpg" width="60%" height="60%">
 
-Also, with only 2GB System Memory and an Intel(R) Celeron(R)CPU N2940 @1.83GHz, it moved noticeably slowly.
+Also, with only 2GB System Memory and an Intel(R) Celeron(R)CPU N2940 @1.83GHz, it moved noticeably slowly. But this was true even for the browser version, unlike the much less graphically intense [Usbong Calculator app](https://github.com/usbong/calc-nw/).
 
 <img src="https://github.com/usbong/game-off-2026-nw/blob/main/notes/nwWorksWackyBoxersLubuntu20Dot04RunsDespiteTerminalMessagesV20261207.jpg" width="100%" height="100%">
+
+### 2) 20261208; 
+
+I've tested NW.js to be able to run Wacky Boxers on a MacBook with a Mac OS version that is earlier than the current `13.0`.
+
+According to Google AI, `NW.js v0.113.0` could run on `Mac OS version 12`.
+
+> NW.js v0.113.0 (and earlier) can run on macOS versions prior to 13.0.
+
+https://dl.nwjs.io/v0.113.0/
+
+Furthermore, I had to allow the app to be openable using this command, as advised by users on [apple.stackexchange.com](https://apple.stackexchange.com/questions/202169/how-can-i-open-an-app-from-an-unidentified-developer-without-using-the-gui).
+
+> xattr -dr com.apple.quarantine "nwjs.app"
+
+I note that the app runs slowly on fullscreen mode and has a margin at the bottom, unlike when it's unmaximized.
+
+<img src="https://github.com/usbong/game-off-2026-nw/blob/main/notes/nwWorksWackyBoxersMacOSVersion12-V20261208.png" width="60%" height="60%">
 
 ## Related link
 
