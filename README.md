@@ -48,17 +48,17 @@ I downloaded the [SDK (v0.121.0) for Windows x64](https://nwjs.io/) and created 
 
 The end result is that I've gotten my JavaScript app running on Windows 11 Pro, but not on a Windows 7 Ultimate machine. 
 
-<img src="https://github.com/usbong/game-off-2026-nw/blob/main/notes/nwWorks20261205T1538.png" width="60%" height="60%">
+<img src="https://github.com/usbong/game-off-2026-nw/blob/main/screenshots/nwWorks20261205T1538.png" width="60%" height="60%">
 
 ### 2) 20261207; 
 
 I've gotten the NW.js to run Wacky Boxers on a LUBUNTU 20.04 Lenovo ideapad 100 laptop, although it threw some errors/warnings.
 
-<img src="https://github.com/usbong/game-off-2026-nw/blob/main/notes/nwWorksWackyBoxersLubuntu20Dot04V20261207.jpg" width="60%" height="60%">
+<img src="https://github.com/usbong/game-off-2026-nw/blob/main/screenshots/nwWorksWackyBoxersLubuntu20Dot04V20261207.jpg" width="60%" height="60%">
 
-Also, with only 2GB System Memory and an Intel(R) Celeron(R)CPU N2940 @1.83GHz, it moved noticeably slowly. But this was true even for the browser version, unlike the much less graphically intense [Usbong Calculator app](https://github.com/usbong/calc-nw/).
+Also, with only 2GB System Memory and an Intel(R) Celeron(R) CPU N2940 @1.83GHz, it moved noticeably slowly. But this was true even for the browser version, unlike the much less graphically intense [Usbong Calculator app](https://github.com/usbong/calc-nw/).
 
-<img src="https://github.com/usbong/game-off-2026-nw/blob/main/notes/nwWorksWackyBoxersLubuntu20Dot04RunsDespiteTerminalMessagesV20261207.jpg" width="100%" height="100%">
+<img src="https://github.com/usbong/game-off-2026-nw/blob/main/screenshots/nwWorksWackyBoxersLubuntu20Dot04RunsDespiteTerminalMessagesV20261207.jpg" width="100%" height="100%">
 
 ### 2) 20261208; 
 
@@ -76,7 +76,19 @@ Furthermore, I had to allow the app to be openable using this command, as advise
 
 I note that the app runs slowly on fullscreen mode and has a margin at the bottom, unlike when it's unmaximized.
 
-<img src="https://github.com/usbong/game-off-2026-nw/blob/main/notes/nwWorksWackyBoxersMacOSVersion12-V20261208.png" width="60%" height="60%">
+<img src="https://github.com/usbong/game-off-2026-nw/blob/main/screenshots/nwWorksWackyBoxersMacOSVersion12-V20261208.png" width="60%" height="60%">
+
+# Additional Note
+
+We've also tested the app to run on Windows 7 Ultimate using `nwjs-sdk-v0.72.0-win-x64`, an earlier version of `NW.js`, as advised by Google AI:
+
+> NW.js v0.72.0 is the last official version that supports Windows 7.
+
+https://dl.nwjs.io/v0.72.0/
+
+<img src="https://github.com/usbong/game-off-2026-nw/blob/main/screenshots/nwWackyBoxersWin7UltimateV20261208.png" width="60%" height="60%">
+
+The app does run rather slowly, but slightly faster than on LUBUNTU 20.04 Lenovo ideapad 100 laptop based on the movement of Red's mouth at the start as well as the movement of the boxers during the actual fight.
 
 ## Related link
 
