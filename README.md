@@ -10,6 +10,10 @@ https://dl.nwjs.io/v0.113.0/
 
 https://apple.stackexchange.com/questions/202169/how-can-i-open-an-app-from-an-unidentified-developer-without-using-the-gui
 
+> xattr -dr com.apple.quarantine "nwjs.app"
+
+noted laggy when on full screen, with margin at the bottom;
+
 
 # How to convert JavaScript apps to desktop apps?
 
