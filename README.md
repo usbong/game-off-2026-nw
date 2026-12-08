@@ -88,7 +88,7 @@ https://dl.nwjs.io/v0.72.0/
 
 <img src="https://github.com/usbong/game-off-2026-nw/blob/main/screenshots/nwWackyBoxersWin7UltimateV20261208.png" width="60%" height="60%">
 
-The app does run rather slowly, but slightly faster than on LUBUNTU 20.04 Lenovo ideapad 100 laptop based on the movement of Red's mouth at the start as well as the movement of the boxers during the actual fight.
+The app does run rather slowly, but slightly faster than on the LUBUNTU 20.04 Lenovo ideapad 100 laptop based on the movement of Red's mouth at the start as well as the movement of the boxers during the actual fight.
 
 ## Related link
 
